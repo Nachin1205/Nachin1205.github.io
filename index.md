@@ -5,7 +5,7 @@ Stack: React · Node.js · Python · SQL · Inglés avanzado
 ## Proyectos
 ### Digitalizador de Facturas y Remitos
 - Automatización con OCR, manejo de PDFs y registro en Excel.
-- [Repositorio](https://github.com/nacholorente/digitalizador-facturas)
+- [Repositorio](https://github.com/Nachin1205/Digitalizador)
 
 ### Sistema de Recibos Digitales
 - Generación de recibos con datos dinámicos y retenciones.
@@ -17,4 +17,4 @@ Stack: React · Node.js · Python · SQL · Inglés avanzado
 
 ## Contacto
 - 📧 nacholorente1205@gmail.com  
-- 🔗 [LinkedIn](www.linkedin.com/in/ramiro-ignacio-lorente-grignola-346058183)  
+- 🔗 [LinkedIn](https://www.linkedin.com/in/ignacio-lorente1205)  
